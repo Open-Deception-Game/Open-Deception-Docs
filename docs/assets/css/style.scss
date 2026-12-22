@@ -1,0 +1,79 @@
+---
+---
+
+// red, sans-serif version of hacker theme
+// original: https://github.com/pages-themes/hacker
+
+$accent: #ff4d4d;
+$link: #ff8a80;
+$sans: Roboto, sans-serif;
+$mono: Consolas, monospace;
+
+// override the hacker theme's variables, before import
+$conifer: $accent;
+$header: $accent;
+
+@import "jekyll-theme-hacker";
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: $sans;
+}
+
+// hide header
+header {
+	display: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	color: $accent;
+	font-weight: 600;
+	letter-spacing: -0.01em;
+	text-shadow: 0 0 10px rgba($accent, 0.15);
+}
+
+a {
+	color: $link;
+	text-shadow: none;
+}
+
+a:hover {
+	color: #fff;
+}
+
+ul li {
+	list-style-image: none;
+}
+
+li::marker {
+	color: $accent;
+}
+
+pre,
+code {
+	font-family: $mono;
+	font-size: 14px;
+}
+
+pre {
+	color: #eaeaea;
+}
+
+code.highlighter-rouge {
+	color: $link;
+}
+
+th,
+hr {
+	border-bottom-color: $accent;
+}
